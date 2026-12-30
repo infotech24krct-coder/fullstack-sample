@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react';
 
 // Replace this with your live Render URL after Phase 5!
-const API_URL = 'https://fullstack-sample-backend.onrender.com/';
+const API_URL = 'https://onrender.com';
+
 
 function App() {
   const [tasks, setTasks] = useState([]);
